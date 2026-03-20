@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<title>SignIn</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: rgb(195,195,255);
+  background-image: url('../images/bg img.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* NAVBAR */
+nav {
+  background-color: rgba(131, 37, 90, 0.98);
+  padding: 12px 0;
+}
+
+nav ul {
+  display: flex;
+  justify-content: space-around;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* CENTER WRAPPER */
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 60px);
+}
+
+/* SIGNIN CARD */
+.card {
+  background: #fff;
+  width: 100%;
+  max-width: 400px;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+h1 {
+  font-weight: 400;
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #5f6368;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+input {
+  width: 100%;
+  padding: 16px 12px;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+  font-size: 16px;
+  outline: none;
+}
+
+input:focus {
+  border: 2px solid #1a73e8;
+}
+
+label {
+  position: absolute;
+  top: 16px;
+  left: 12px;
+  color: #5f6368;
+  font-size: 16px;
+  transition: 0.2s ease;
+  pointer-events: none;
+  background: white;
+  padding: 0 4px;
+}
+
+input:focus + label,
+input:not(:placeholder-shown) + label {
+  top: -8px;
+  left: 8px;
+  font-size: 12px;
+  color: #1a73e8;
+}
+
+.link {
+  color: #1a73e8;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 30px;
+}
+
+button {
+  background: #1a73e8;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1669c1;
+}
+
+.error {
+  color: #d93025;
+  font-size: 13px;
+  margin-top: 6px;
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .card {
+    margin: 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <ul>
+    <li><a href="Home.html">Home</a></li>
+    <li><a href="About.html">About</a></li>
+    <li><a href="Cartoon.html">Cartoon</a></li>
+    <li><a href="Shots.html">Shots</a></li>
+    <li><a href="Contact.html">Contact</a></li>
+    <li><a href="Drawing.html">Drawing</a></li>
+    <li><a href="SignIn.html">SignIn</a></li>
+    <li><a href="SignOut.html">SignOut</a></li>
+  </ul>
+</nav>
+
+<div class="main">
+  <div class="card">
+
+    <h1>Sign in</h1>
+    <div class="subtitle">Use your account</div>
+
+    <div class="input-group">
+      <input type="email" id="email" placeholder=" " required>
+      <label>Email or phone</label>
+      <div class="error" id="emailError">Enter a valid email address.</div>
+    </div>
+
+    <div class="input-group">
+      <input type="password" id="password" placeholder=" " required>
+      <label>Password</label>
+      <div class="error" id="passError">Incorrect password. Try again.</div>
+    </div>
+
+    <div onclick="forgotPassword()" class="link">Forgot password?</div>
+
+    <div class="actions">
+      <button onclick="validate()">Next</button>
+    </div>
+
+  </div>
+</div>
+
+<script>
+function validate() {
+  const email = document.getElementById('email');
+  const password = document.getElementById('password');
+  const emailError = document.getElementById('emailError');
+  const passError = document.getElementById('passError');
+
+  let valid = true;
+
+  if (!email.value.includes("@")) {
+    emailError.style.display = "block";
+    valid = false;
+  } else {
+    emailError.style.display = "none";
+  }
+
+  if (password.value.length < 6) {
+    passError.style.display = "block";
+    valid = false;
+  } else {
+    passError.style.display = "none";
+  }
+
+  if (valid) {
+    alert("Signed in successfully!");
+  }
+}
+
+function forgotPassword() {
+  const email = document.getElementById('email').value;
+
+  if (!email.includes("@")) {
+    alert("Please enter your email first so we can send a reset link.");
+  } else {
+    alert("Password reset link has been sent to " + email);
+  }
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cartoon</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #9daaff;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav {
+      background-color: rgba(131, 37, 90, 0.98);
+      padding: 10px 0;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: space-around;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav ul li a:hover {
+      color: gold;
+    }
+
+    h1, h2 {
+      color: gold;
+    }
+
+    p {
+      color: #ddd;
+      line-height: 1.5;
+    }
+
+    .top-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin: 15px 0;
+    }
+
+    .top-buttons a {
+      text-decoration: none;
+      color: rgb(255, 0, 0);
+      background: #fff;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+
+    .top-buttons a:hover {
+      background: gold;
+      color: rgb(248, 82, 5);
+      transition: 0.2s;
+    }
+
+    .card-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      margin: 30px 0;
+      padding: 0 10px;
+    }
+
+    .cartoon-card {
+      background: #000;
+      width: 260px;
+      border-radius: 16px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+      transition: transform 0.2s;
+    }
+
+    .cartoon-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .cartoon-card img {
+      width: 160px;
+      height: 170px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    .cartoon-card h2 {
+      margin-bottom: 8px;
+    }
+
+    .cartoon-card p {
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .cartoon-card a {
+      display: inline-block;
+      padding: 8px 18px;
+      border-radius: 20px;
+      border: 1px solid gold;
+      color: gold;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .cartoon-card a:hover {
+      background: gold;
+      color: rgb(255, 4, 238);
+    }
+
+    .youtube-links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .gold-back-btn {
+      display: inline-block;
+      background: linear-gradient(145deg, #020617, #0548ff);
+      color: #ffd700;
+      text-decoration: none;
+      padding: 14px 26px;
+      border-radius: 14px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      border: 1px solid rgba(255, 215, 0, 0.6);
+      box-shadow: 0 0 6px rgba(255, 215, 0, 0.5), 0 0 16px rgba(255, 215, 0, 0.35), inset 0 0 6px rgba(255, 215, 0, 0.25);
+      transition: transform 0.12s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+      text-align: center;
+    }
+
+    .gold-back-btn:hover {
+      box-shadow: 0 0 10px rgba(255, 215, 0, 0.9), 0 0 28px rgba(255, 215, 0, 0.7), inset 0 0 8px rgba(255, 215, 0, 0.4);
+      transform: translateY(-1px);
+    }
+
+    .gold-back-btn:active {
+      transform: scale(0.96);
+      box-shadow: 0 0 6px rgba(255, 215, 0, 0.5), inset 0 0 10px rgba(0, 0, 0, 0.6);
+    }
+
+    footer {
+      background: #0f0f0f;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      margin-top: 50px;
+    }
+
+    .footer-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      padding: 50px 8%;
+    }
+
+    .footer-section h2, .footer-section h3 {
+      color: gold;
+      margin-bottom: 15px;
+    }
+
+    .footer-section p, .footer-section ul li a {
+      color: #ccc;
+      font-size: 14px;
+      text-decoration: none;
+    }
+
+    .footer-section ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-section ul li {
+      margin-bottom: 10px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid #333;
+      text-align: center;
+      padding: 15px;
+      font-size: 13px;
+      color: #aaa;
+    }
+
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    .social-grid a {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: 0.8rem;
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .social-grid img {
+      width: 35px;
+      height: auto;
+      margin-bottom: 5px;
+    }
+  </style>
+</head>
+
+<body style="background-image: url('../images/bg\ img.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+
+  <!-- Navigation -->
+  <nav style="background-color: rgba(131, 37, 90, 0.983); padding: 10px 0; text-align: center;">
+    <ul style="display: flex; justify-content: space-around; list-style: none; margin: 0; padding: 0;">
+        <li class="home"> 
+            <a href="Home.html" style="color: white; text-decoration: none;">Home</a>
+        </li>
+        <li class="about">
+            <a href="About.html" style="color: white; text-decoration: none;">About</a>
+        </li>
+        <li class="cartoon">
+            <a href="Cartoon.html" style="color: white; text-decoration: none;">Cartoon</a>
+        </li>
+        <li class="shots">
+            <a href="Shots.html" style="color: white; text-decoration: none;">Shots</a>
+        </li>
+        <li>
+            <a href="Contact.html" style="color: white; text-decoration: none;">Contact</a>
+        </li>
+        <li>
+            <a href="Drawing.html" style="color: white; text-decoration: none;">Drawing</a>
+        </li>
+             <li>
+            <a href="SignIn.html" style="color: white; text-decoration: none;">SignIn</a>
+        </li>
+          <li>
+            <a href="SignOut.html" style="color: white; text-decoration: none;">SignOut</a>
+        </li>
+    </ul>
+</nav>
+
+  <!-- Header -->
+  <div style="text-align:center; margin:20px 0;">
+    <h1>My Cartoon Website</h1>
+    <p>Welcome to a world where ideas bounce, colors pop, and characters definitely have opinions. This space is reserved for exciting stories, silly moments, and important information that hasn’t quite arrived yet—but don’t worry, it’s on the way!
+
+Right now, this text is standing in for something magical.
+
+ Every great story starts with a blank space… or at least a very enthusiastic placeholder like this one.
+</p>
+  </div>
+
+  <!-- Top Buttons -->
+  <div class="top-buttons">
+    <a href="https://www.Playgama.com/">GAMES</a>
+    <a href="https://www.youtube.com">VIDEOS</a>
+    <a href="https://www.adaptedmind.com">ACTIVITIES</a>
+  </div>
+  
+
+  <button><a style="text-decoration:none;" href="https://us-en.superbook.cbn.com/">Superbook</a></button>
+
+
+
+  <!-- Cards Section -->
+  <h1 style="text-align:center;">Here are some more images</h1>
+  <div class="card-container">
+    <div class="cartoon-card">
+      <h2>👨‍👩‍👧 Family</h2>
+      <img src="../images/gh.jpg" alt="Family">
+      <p>Heartwarming, funny, and perfect for everyone.</p>
+      <a href="https://www.youtube.com/">Watch Now</a>
+    </div>
+
+    <div class="cartoon-card">
+      <h2>🧑 Adults</h2>
+      <img src="../images/images (13).jpg" alt="Adults">
+      <p>Smart and intense cartoons for adults.</p>
+      <a href="https://www.youtube.com/">Watch Now</a>
+    </div>
+
+    <div class="cartoon-card">
+      <h2>🧑 Teenagers</h2>
+      <img src="../images/images (3).jpg" alt="Teenagers">
+      <p>Bold stories and action-packed moments for teens.</p>
+      <a href="https://www.youtube.com/">Watch Now</a>
+    </div>
+
+    <div class="cartoon-card">
+      <h2>🧒 Kids</h2>
+      <img src="../images/download (2).jpg" alt="Kids">
+      <p>Fun and educational cartoons for kids.</p>
+      <a href="https://www.youtubekids.com/">Watch Now</a>
+    </div>
+
+    <div class="cartoon-card">
+      <h2>👶 Baby</h2>
+      <img src="../images/download.jpg" alt="Baby">
+      <p>Gentle, calming shows with adorable characters.</p>
+    
+      <a href="https://www.youtubekids.com/">Watch Now</a>
+    </div>
+  </div>
+  <br>
+  <h2>Click on any of them.</h2>
+<div style="display: flex;text-decoration: none;justify-content: space-around;">
+<div>
+<button><a  href="edge://surf/" style="text-decoration: none;">Surf Game</a></button>
+</div>
+<div>
+  <button><a href="https://www.shein.com" style="text-decoration: none;">Shein</a></button>
+</div>
+<div>
+<button><a href="https://gemmo.ai/"style="text-decoration: none;">Gemmo.ai</a></button>
+</div>
+<div>
+  <button><a href="https://www.zara.com/"style="text-decoration: none;">Zara</a></button>
+</div>
+<div>
+  <button><a href="https://gemini.google.com/app"style="text-decoration: none;">Gemini.ai</a></button>
+</div>
+<div>
+  <button><a href="https://www.temu.com/ng"style="text-decoration: none;">Temu</a></button>
+</div>
+<div>
+  <button><a href="https://glovoapp.com/en"style="text-decoration: none;">Glovo</a></button>
+</div>
+<div>
+  <button><a href="https://www.showmax.com/ng"style="text-decoration: none;">Showmax</a></button>
+</div>
+<div>
+ <button> <a href="https://www.google.com/xhtml/search?zx=1771749804929&no_sw_cr=1"style="text-decoration: none;"> Google</a></button>
+</div>
+</div>
+
+  <!-- YouTube Links -->
+  <div class="youtube-links">
+    <a href="https://www.youtube.com/" class="gold-back-btn">▶ YouTube Home</a>
+    <a href="https://www.youtube.com/shorts" class="gold-back-btn">📱 YouTube Shorts</a>
+    <a href="https://music.youtube.com/" class="gold-back-btn">🎵 YouTube Music</a>
+    <a href="https://www.youtube.com/feed/trending" class="gold-back-btn">🔥 Trending</a>
+    <a href="https://www.youtube.com/gaming" class="gold-back-btn">🎮 Gaming</a>
+    <a href="https://www.youtube.com/movies" class="gold-back-btn">🎬 Movies</a>
+    <a href="https://www.youtube.com/live" class="gold-back-btn">🔴 Live</a>
+    <a href="https://www.youtube.com/kids" class="gold-back-btn">🧒 YouTube Kids</a>
+    <a href="https://www.youtube.com/feed/subscriptions" class="gold-back-btn">⭐ Subscriptions</a>
+    <a href="https://www.youtube.com/results?search_query=cartoons" class="gold-back-btn">🎨 Cartoons</a>
+    <a href="https://www.youtubekids.com/" class="gold-back-btn">🎨 YouTube Activities</a>
+  </div>
+    <footer style="background-color: #000000;">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h2 style="color: #eee;" ><img src="../images/OIP.webp" alt="Logo" style="width:40px; vertical-align:middle;"> Grow Wise Animation</h2>
+        <p style="color: #eee;">Inspiring stories, animations, and creativity for kids and families worldwide.</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Videos</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <div class="social-grid">
+          <a href="#"><img src="../images/jjk.webp" alt="">YouTube</a>
+          <a href="#"><img src="../images/k,.webp" alt="">Instagram</a>
+          <a href="#"><img src="../images/download (1).webp" alt="">Facebook</a>
+          <a href="#"><img src="../images/download.webp" alt="">YouTube Kids</a>
+          <a href="#"><img src="../images/download (3).webp" alt="">Twitter</a>
+          <a href="#"><img src="../images/download (2).webp" alt="">Tiktok</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Grow Wise Animation. All rights reserved. Edited by Efau</p>
+    </div>
+  </footer>
+
+</body>
+</html>

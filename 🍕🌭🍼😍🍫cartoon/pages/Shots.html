@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shots</title>
+
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../style/index.css">
+</head>
+<style>
+  
+    .youtube-links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .gold-back-btn {
+      display: inline-block;
+      background: linear-gradient(145deg, #020617, #0548ff);
+      color: #ffd700;
+      text-decoration: none;
+      padding: 14px 26px;
+      border-radius: 14px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      border: 1px solid rgba(255, 215, 0, 0.6);
+      box-shadow: 0 0 6px rgba(255, 215, 0, 0.5), 0 0 16px rgba(255, 215, 0, 0.35), inset 0 0 6px rgba(255, 215, 0, 0.25);
+      transition: transform 0.12s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+      text-align: center;
+    }
+
+    .gold-back-btn:hover {
+      box-shadow: 0 0 10px rgba(255, 215, 0, 0.9), 0 0 28px rgba(255, 215, 0, 0.7), inset 0 0 8px rgba(255, 215, 0, 0.4);
+      transform: translateY(-1px);
+    }
+
+    .gold-back-btn:active {
+      transform: scale(0.96);
+      box-shadow: 0 0 6px rgba(255, 215, 0, 0.5), inset 0 0 10px rgba(0, 0, 0, 0.6);
+    }
+      .footer-section {
+  max-width: 350px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  color: gold;
+}
+
+.footer-logo-img {
+  width: 40px;
+  height: auto;
+}
+
+.footer-text {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #ccc;
+  line-height: 1.5;
+}
+
+    .footer {
+  background: #111;
+  color: #fff;
+  padding: 30px 20px;
+}
+
+.footer-section h3 {
+  margin-bottom: 15px;
+}
+
+.social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.social-links a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: gold;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.social-links a:hover {
+  color: #fff;
+}
+
+.social-links img {
+  width: 19px;
+  height: 29px;
+}
+
+.footer-bottom {
+  margin-top: 25px;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.main-footer {
+  background-color: #0f0f0f;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  margin-top: 50px;
+}
+  .footer-section {
+  max-width: 350px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  color: gold;
+}
+
+.footer-logo-img {
+  width: 40px;
+  height: auto;
+}
+
+.footer-text {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #ccc;
+  line-height: 1.5;
+}
+
+  .main-footer {
+  background-color: #0f0f0f;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  margin-top: 50px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  padding: 50px 8%;
+}
+
+.footer-logo {
+  font-size: 22px;
+  color: gold;
+  margin-bottom: 10px;
+}
+
+.footer-text {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #cccccc;
+}
+
+.footer-section h3 {
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: gold;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section ul li a,
+.social-links a {
+  color: #cccccc;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-section ul li a:hover,
+.social-links a:hover {
+  color: gold;
+}
+
+.social-links a {
+  display: inline-block;
+  margin-right: 15px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+  color: #aaaaaa;
+}
+
+    .youtube-links{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+    .youtube-links{
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin: 40px 0;
+  flex-wrap: wrap;
+}
+
+    
+    .gold-back-btn{
+  display: inline-block;
+  background: linear-gradient(145deg, #020617, #0b1225);
+  color: #ffd700;
+  text-decoration: none;
+  padding: 14px 26px;
+  border-radius: 14px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  border: 1px solid rgba(255, 215, 0, 0.6);
+  
+  /* Golden glow */
+  box-shadow:
+    0 0 6px rgba(255, 215, 0, 0.5),
+    0 0 16px rgba(255, 215, 0, 0.35),
+    inset 0 0 6px rgba(255, 215, 0, 0.25);
+
+  transition: 
+    transform 0.12s ease,
+    box-shadow 0.2s ease,
+    opacity 0.2s ease;
+}
+
+/* Hover glow boost */
+.gold-back-btn:hover{
+  box-shadow:
+    0 0 10px rgba(255, 215, 0, 0.9),
+    0 0 28px rgba(255, 215, 0, 0.7),
+    inset 0 0 8px rgba(255, 215, 0, 0.4);
+  transform: translateY(-1px);
+}
+
+/* Click effect */
+.gold-back-btn:active{
+  transform: scale(0.96);
+  box-shadow:
+    0 0 6px rgba(255, 215, 0, 0.5),
+    inset 0 0 10px rgba(0, 0, 0, 0.6);
+}
+
+</style>
+<body style="background-image: url('../images/bg\ img.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+  <nav style="background-color: rgba(131, 37, 90, 0.983); padding: 10px 0; text-align: center;">
+    <ul style="display: flex; justify-content: space-around; list-style: none; margin: 0; padding: 0;">
+        <li class="home"> 
+            <a href="Home.html" style="color: white; text-decoration: none;">Home</a>
+        </li>
+        <li class="about">
+            <a href="About.html" style="color: white; text-decoration: none;">About</a>
+        </li>
+        <li class="cartoon">
+            <a href="Cartoon.html" style="color: white; text-decoration: none;">Cartoon</a>
+        </li>
+        <li class="shots">
+            <a href="Shots.html" style="color: white; text-decoration: none;">Shots</a>
+        </li>
+        <li>
+            <a href="Contact.html" style="color: white; text-decoration: none;">Contact</a>
+        </li>
+        <li>
+            <a href="Drawing.html" style="color: white; text-decoration: none;">Drawing</a>
+        </li>
+             <li>
+            <a href="SignIn.html" style="color: white; text-decoration: none;">SignIn</a>
+        </li>
+          <li>
+            <a href="SignOut.html" style="color: white; text-decoration: none;">SignOut</a>
+        </li>
+    </ul>
+</nav>
+<div style="color: #ffd700 ;text-align: center;">
+<h1 style="text-align: center;">Welcome to Shots.</h1>
+<h5 style="color: #020617;">This is Shots and you are going to have <br> lots of fun. Scoll down to start watching. </h5>
+</div>
+<div style="
+width:100% ;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+">
+
+  <!-- TEXT CARD -->
+  <div style="
+
+    max-width: 420px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    color: #000000;
+  ">
+    <p style="margin: 0; line-height: 1.6  ;  ">
+Meet funny heroes, mischievous sidekicks, and unforgettable villains who bring stories to life in the most entertaining way.<br>
+Each episode is crafted with care, mixing humor, heart, and imagination into every scene.<br>
+Our goal is simple: to make you smile, laugh, and keep coming back for more.<br>
+<br>
+This cartoon universe is always growing, with new characters, fresh stories, and exciting surprises added regularly.<br>
+So grab some snacks, relax, and dive into a world where anything is possible and fun has no limits.<br>
+Thank you for being part of our cartoon family — the adventure starts right here!<br>
+<br>
+Stay tuned, stay playful, and let your imagination run wild with us!<br>
+
+
+    </p>
+  </div>
+
+  <!-- IMAGE CARD -->
+  <div style=" max-width: 420px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    color: #000000;">
+        <p style="margin: 0; line-height: 1.6  ;  ">
+          This space may eventually introduce characters, explain episodes, share behind-the-scenes details, or guide visitors through different animated projects.
+
+Imagine this section filled with jokes that make people smile, stories that spark imagination, and messages that feel friendly instead of boring. No confusing words, no stiff sentences—just fun, simple language that feels like it belongs in a cartoon universe where anything can happen.
+
+ Maybe it will explain who we are, introduce a lovable hero,  Describe an adventure involving snacks, laser eyes, or a mysterious talking cat. For now, it’s just here to make sure everything looks right: the spacing.
+
+As you scroll, pretend this text is whispering: “Cool stuff coming soon!” Maybe tomorrow it will be replaced with character bios, episode summaries, or a welcome message from your animated mascot. Until then, it’s doing an important job—holding the place so the real stars can shine later.
+
+Thanks for visiting, exploring, and believing in cartoons. Stay curious, stay playful, and don’t forget.
+
+
+    </p>
+  </div>
+
+</div>
+
+
+   
+  <!-- YouTube Links -->
+  <div class="youtube-links" style="display: flex;">
+    <a href="https://www.youtube.com/" class="gold-back-btn">▶ YouTube Home</a>
+    <a href="https://www.youtube.com/shorts" class="gold-back-btn">📱 YouTube Shorts</a>
+    <a href="https://music.youtube.com/" class="gold-back-btn">🎵 YouTube Music</a>
+    <a href="https://www.youtube.com/feed/trending" class="gold-back-btn">🔥 Trending</a>
+    <a href="https://www.youtube.com/gaming" class="gold-back-btn">🎮 Gaming</a>
+    <a href="https://www.youtube.com/movies" class="gold-back-btn">🎬 Movies</a>
+    <a href="https://www.youtube.com/live" class="gold-back-btn">🔴 Live</a>
+    <a href="https://www.youtube.com/kids" class="gold-back-btn">🧒 YouTube Kids</a>
+    <a href="https://www.youtube.com/feed/subscriptions" class="gold-back-btn">⭐ Subscriptions</a>
+    <a href="https://www.youtube.com/results?search_query=cartoons" class="gold-back-btn">🎨 Cartoons</a>
+    <a href="https://www.youtubekids.com/" class="gold-back-btn">🎨 YouTube Activities</a>
+  </div>
+
+
+
+ 
+      <footer style="background-color: #000000;">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h2 style="color: #eee;" ><img src="../images/OIP.webp" alt="Logo" style="width:40px; vertical-align:middle;"> Grow Wise Animation</h2>
+        <p style="color: #eee;">Inspiring stories, animations, and creativity for kids and families worldwide.</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Videos</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <div class="social-grid">
+          <a href="#"><img src="../images/jjk.webp" alt="">YouTube</a>
+          <a href="#"><img src="../images/k,.webp" alt="">Instagram</a>
+          <a href="#"><img src="../images/download (1).webp" alt="">Facebook</a>
+          <a href="#"><img src="../images/download.webp" alt="">YouTube Kids</a>
+          <a href="#"><img src="../images/download (3).webp" alt="">Twitter</a>
+          <a href="#"><img src="../images/download (2).webp" alt="">Tiktok</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Grow Wise Animation. All rights reserved. Edited by Efau</p>
+    </div>
+  </footer>
+
+<style>
+  /* This creates the 3-per-row layout */
+  .social-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  /* Keeps the icon above the text and centered */
+  .social-grid a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    font-size: 0.8rem;
+    color: inherit;
+  }
+
+  .social-grid img {
+    width: 35px; /* Adjust size to fit your footer */
+    height: auto;
+    margin-bottom: 5px;
+  }
+</style>
+
+</body>
+</html>

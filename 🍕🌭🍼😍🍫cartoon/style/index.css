@@ -1,0 +1,64 @@
+.site-footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #f1f1f1; /* light background cover */
+    margin-top: 40px;
+}
+
+.site-footer hr {
+    width: 90%;
+    margin: 0 auto 20px auto;
+    border: none;
+    border-top: 1px solid #ccc;
+}
+
+.footer-links a {
+    margin: 0 10px;
+    color: #333;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-location {
+    margin-top: 10px;
+    color: #555;
+    font-size: 14px;
+}
+  body {
+            background-image: url("yourimage.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        body {
+    background-image: url("yourimage.jpg");
+    background-repeat: no-repeat;      
+    background-size: cover;            
+    background-position: center;    
+    background-attachment: fixed;      
+}
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url("yourimage.jpg");
+    background-size: cover;          /* makes it full screen */
+    background-repeat: no-repeat;    /* stops repeating */
+    background-position: center;     /* centers the image */
+    background-attachment: fixed;    /* optional: keeps image in one place */
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url("yourimage.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+

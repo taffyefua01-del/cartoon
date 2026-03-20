@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEARCH</title>
+</head>
+<body>
+  <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Image Search for Drawing</title>
+  <style>
+        .footer-section {
+  max-width: 350px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  color: gold;
+}
+
+.footer-logo-img {
+  width: 40px;
+  height: auto;
+}
+
+.footer-text {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #ccc;
+  line-height: 1.5;
+}
+
+    .footer {
+  background: #111;
+  color: #fff;
+  padding: 30px 20px;
+}
+
+.footer-section h3 {
+  margin-bottom: 15px;
+}
+
+.social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.social-links a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: gold;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.social-links a:hover {
+  color: #fff;
+}
+
+.social-links img {
+  width: 19px;
+  height: 29px;
+}
+
+.footer-bottom {
+  margin-top: 25px;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.main-footer {
+  background-color: #0f0f0f;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  margin-top: 50px;
+}
+    .footer-section {
+  max-width: 350px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  color: gold;
+}
+
+.footer-logo-img {
+  width: 40px;
+  height: auto;
+}
+
+.footer-text {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #ccc;
+  line-height: 1.5;
+}
+
+    .gold-back-btn{
+  display: inline-block;
+  background: linear-gradient(145deg, #020617, #0b1225);
+  color: #ffd700;
+  text-decoration: none;
+  padding: 14px 26px;
+  border-radius: 14px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  border: 1px solid rgba(255, 215, 0, 0.6);
+  
+  /* Golden glow */
+  box-shadow:
+    0 0 6px rgba(255, 215, 0, 0.5),
+    0 0 16px rgba(255, 215, 0, 0.35),
+    inset 0 0 6px rgba(255, 215, 0, 0.25);
+
+  transition: 
+    transform 0.12s ease,
+    box-shadow 0.2s ease,
+    opacity 0.2s ease;
+}
+
+/* Hover glow boost */
+.gold-back-btn:hover{
+  box-shadow:
+    0 0 10px rgba(255, 215, 0, 0.9),
+    0 0 28px rgba(255, 215, 0, 0.7),
+    inset 0 0 8px rgba(255, 215, 0, 0.4);
+  transform: translateY(-1px);
+}
+
+/* Click effect */
+.gold-back-btn:active{
+  transform: scale(0.96);
+  box-shadow:
+    0 0 6px rgba(255, 215, 0, 0.5),
+    inset 0 0 10px rgba(0, 0, 0, 0.6);
+}
+
+    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+
+    body{
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0f172a, #020617);
+      color: #fff;
+      padding: 20px;
+    }
+
+    .wrap{
+      width: 100%;
+      max-width: 980px;
+      margin: 0 auto;
+      display: grid;
+      gap: 18px;
+    }
+
+    h1{
+      margin: 8px 0 0;
+      font-size: clamp(18px, 2.5vw, 26px);
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+
+    .hint{
+      margin: 0;
+      opacity: 0.75;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    /* Search bar */
+    .search-bar{
+      display: flex;
+      gap: 10px;
+      width: 100%;
+      background: rgba(255,255,255,0.08);
+      border-radius: 999px;
+      padding: 8px;
+      border: 1px solid rgba(255,255,255,0.18);
+      backdrop-filter: blur(10px);
+    }
+
+    .search-bar input{
+      flex: 1;
+      border: none;
+      outline: none;
+      padding: 14px 18px;
+      font-size: 16px;
+      border-radius: 999px;
+      background: transparent;
+      color: #fff;
+    }
+
+    .search-bar input::placeholder{
+      color: rgba(255,255,255,0.6);
+    }
+
+    .search-bar button{
+      border: none;
+      cursor: pointer;
+      padding: 0 20px;
+      border-radius: 999px;
+      font-size: 16px;
+      font-weight: 700;
+      background: #e2e8f0;
+      color: #020617;
+      transition: transform 0.1s ease, opacity 0.2s ease;
+      min-width: 110px;
+    }
+
+    .search-bar button:hover{ opacity: 0.92; }
+    .search-bar button:active{ transform: scale(0.98); }
+
+    /* Toolbar */
+    .toolbar{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      opacity: 0.9;
+    }
+
+    .status{
+      font-size: 14px;
+      opacity: 0.85;
+    }
+
+    .clear-btn{
+      border: 1px solid rgba(255,255,255,0.18);
+      background: rgba(255,255,255,0.08);
+      color: #fff;
+      padding: 10px 14px;
+      border-radius: 14px;
+      cursor: pointer;
+    }
+
+    .clear-btn:hover{ opacity: 0.9; }
+
+    /* Results grid */
+    .grid{
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    .card{
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.12);
+      background: rgba(255,255,255,0.06);
+      transform: translateY(0);
+      transition: transform 0.12s ease, opacity 0.2s ease;
+    }
+
+    .card:hover{
+      transform: translateY(-2px);
+    }
+
+    .card img{
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .meta{
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      opacity: 0.85;
+    }
+
+    .tag{
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.12);
+      background: rgba(0,0,0,0.18);
+      max-width: 70%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .open{
+      color: #fff;
+      text-decoration: none;
+      border: 1px solid rgba(255,255,255,0.12);
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.06);
+    }
+    .open:hover{ opacity: 0.9; }
+
+    /* Empty state */
+    .empty{
+      padding: 18px;
+      border-radius: 18px;
+      border: 1px dashed rgba(255,255,255,0.18);
+      background: rgba(255,255,255,0.05);
+      opacity: 0.9;
+      line-height: 1.5;
+    }
+
+    /* Responsive breakpoints */
+    @media (max-width: 900px){
+      .grid{ grid-template-columns: repeat(3, 1fr); }
+      .card img{ height: 170px; }
+    }
+
+    @media (max-width: 650px){
+      .grid{ grid-template-columns: repeat(2, 1fr); }
+      .search-bar button{ min-width: 90px; }
+    }
+
+    @media (max-width: 480px){
+      .search-bar{ gap: 8px; padding: 6px; }
+      .search-bar input{ font-size: 14px; padding: 12px 14px; }
+      .search-bar button{ font-size: 14px; padding: 0 14px; min-width: 80px; }
+      .card img{ height: 150px; }
+    }
+  </style>
+</head>
+
+<body>
+       <nav style="background-color: rgba(131, 37, 90, 0.983); padding: 10px 0; text-align: center;">
+    <ul style="display: flex; justify-content: space-around; list-style: none; margin: 0; padding: 0;">
+        <li class="home"> 
+            <a href="Home.html" style="color: white; text-decoration: none;">Home</a>
+        </li>
+        <li class="about">
+            <a href="About.html" style="color: white; text-decoration: none;">About</a>
+        </li>
+        <li class="cartoon">
+            <a href="Cartoon.html" style="color: white; text-decoration: none;">Cartoon</a>
+        </li>
+        <li class="shots">
+            <a href="Shots.html" style="color: white; text-decoration: none;">Shots</a>
+        </li>
+        <li>
+            <a href="Contact.html" style="color: white; text-decoration: none;">Contact</a>
+        </li>
+        <li>
+            <a href="Drawing.html" style="color: white; text-decoration: none;">Drawing</a>
+        </li>
+             <li>
+            <a href="SignIn.html" style="color: white; text-decoration: none;">SignIn</a>
+        </li>
+          <li>
+            <a href="SignOut.html" style="color: white; text-decoration: none;">SignOut</a>
+        </li>
+    </ul>
+</nav>
+
+  <div class="wrap">
+    <div>
+      <h1>Search Images to Draw</h1>
+      <p class="hint">Try: “portrait”, “anime girl”, “hands”, “car”, “landscape”, “cat”, “afro hair”, “fashion pose”.</p>
+    </div>
+
+    <form class="search-bar" id="form">
+      <input id="q" type="search" placeholder="Search images to draw..." aria-label="Search images to draw" />
+      <button type="submit">Search</button>
+    </form>
+
+    <div class="toolbar">
+      <div class="status" id="status">Type a keyword and hit Search.</div>
+      <button class="clear-btn" id="clear" type="button">Clear</button>
+    </div>
+
+    <div id="results">
+      <div class="empty">
+        Your results will appear here as a responsive grid.<br />
+        Tip: Use specific words like “side profile face”, “dynamic pose”, “pencil sketch reference”.
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const form = document.getElementById("form");
+    const input = document.getElementById("q");
+    const results = document.getElementById("results");
+    const status = document.getElementById("status");
+    const clearBtn = document.getElementById("clear");
+
+    function makeCard(imgUrl, query, index) {
+      const openLink = "https://unsplash.com/s/photos/" + encodeURIComponent(query);
+
+      return `
+        <div class="card">
+          <img src="${imgUrl}" alt="Result for ${query} ${index + 1}" loading="lazy" />
+          <div class="meta">
+            <span class="tag">${query}</span>
+            <a class="open" href="${openLink}" target="_blank" rel="noopener">Open</a>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderGrid(query) {
+      const count = 12; // number of images to show
+      const clean = query.trim() || "drawing reference";
+
+      status.textContent = `Showing results for: "${clean}"`;
+
+      // Unsplash "source" endpoint (no key). We add a unique "sig" to avoid duplicates.
+      let html = `<div class="grid">`;
+      for (let i = 0; i < count; i++) {
+        const imgUrl = `https://source.unsplash.com/featured/600x400?${encodeURIComponent(clean)}&sig=${Date.now() + i}`;
+        html += makeCard(imgUrl, clean, i);
+      }
+      html += `</div>`;
+
+      results.innerHTML = html;
+    }
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      renderGrid(input.value);
+    });
+
+    clearBtn.addEventListener("click", () => {
+      input.value = "";
+      status.textContent = "Cleared. Type a keyword and hit Search.";
+      results.innerHTML = `
+        <div class="empty">
+          Your results will appear here as a responsive grid.<br />
+          Tip: Try “portrait lighting”, “gesture drawing”, “full body pose”.
+        </div>
+      `;
+      input.focus();
+    });
+
+    // Optional: run a default search on load
+    renderGrid("drawing reference");
+  </script>
+  
+      <footer style="background-color: #000000;">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h2 style="color: #eee;" ><img src="../images/OIP.webp" alt="Logo" style="width:40px; vertical-align:middle;"> Grow Wise Animation</h2>
+        <p style="color: #eee;">Inspiring stories, animations, and creativity for kids and families worldwide.</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Videos</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <div class="social-grid">
+          <a href="#"><img src="../images/jjk.webp" alt="">YouTube</a>
+          <a href="#"><img src="../images/k,.webp" alt="">Instagram</a>
+          <a href="#"><img src="../images/download (1).webp" alt="">Facebook</a>
+          <a href="#"><img src="../images/download.webp" alt="">YouTube Kids</a>
+          <a href="#"><img src="../images/download (3).webp" alt="">Twitter</a>
+          <a href="#"><img src="../images/download (2).webp" alt="">Tiktok</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Grow Wise Animation. All rights reserved. Edited by Efau</p>
+    </div>
+  </footer>
+</body>
+</html>
+  
+</body>
+</html>
